@@ -1,2 +1,2 @@
 # Lyrical-UTA
-An automated lyric-to-vocal synchronization engine leveraging deep learning and forced alignment for perfect phonetic timing in Japanese music.
+A highly utility versatile application dedicated for casual Japanese music data retrieving.
